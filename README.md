@@ -60,5 +60,5 @@ Focuses on maintainable portfolio content management rather than a static page: 
 ## Links
 
 - Portfolio: [portfolio repository](https://github.com/DamiBeGud/portfolio)
-- LinkedIn: [YOUR_LINKEDIN_URL](YOUR_LINKEDIN_URL)
-- Email: `YOUR_EMAIL_ADDRESS`
+- LinkedIn: [Damjan Mlinaric]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/damjan-mlinaric-a80b43360/))
+- Email: `mlinaricdamjan6@gmail.com`
